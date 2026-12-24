@@ -1,0 +1,407 @@
+
+{% extends "base.html" %}
+
+{% block breadcrumb %}Research{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">NETWORK RELIABILITY RESEARCH</div>
+        <h1>Research</h1>
+        <p class="subtitle">
+            연구 설계, 실험 방법론 및 재현성 자료
+        </p>
+    </div>
+</div>
+
+<section class="panel research-hero">
+    <div class="eyebrow">NETSENSE · RESEARCH PROJECT 2026</div>
+
+    <h2>
+        패킷 손실 환경에서 헬스체크 방식이<br>
+        장애 오탐 발생 빈도와 감지 시간에 미치는 영향
+    </h2>
+
+    <p class="research-english">
+        The Impact of Health Check Policies on False Alarm
+        Frequency and Failure Detection Time under Packet Loss
+    </p>
+
+    <div class="research-author">
+        <div>
+            <span>Researcher</span>
+            <strong>정성은</strong>
+        </div>
+        <div>
+            <span>Research Field</span>
+            <strong>Network Reliability</strong>
+        </div>
+        <div>
+            <span>Research Period</span>
+            <strong>December 2026</strong>
+        </div>
+    </div>
+</section>
+
+<div class="kpi-grid">
+    {% for label, value, desc in [
+        ("POLICIES", "2", "헬스체크 판정 정책"),
+        ("LOSS CONDITIONS", "3", "패킷 손실 조건"),
+        ("COMPLETED TRIALS", "60", "본실험 완료 횟수"),
+        ("OBSERVATION", "300 s", "회차별 정상 운영 관찰")
+    ] %}
+    <article class="panel kpi">
+        <span class="kpi-label">{{ label }}</span>
+        <strong>{{ value }}</strong>
+        <span class="kpi-desc">{{ desc }}</span>
+    </article>
+    {% endfor %}
+</div>
+
+<article class="panel analysis-section research-section">
+    <div class="panel-heading">
+        <h2>Research Objective</h2>
+        <p>연구 배경 및 목적</p>
+    </div>
+
+    <p>
+        네트워크 패킷 손실은 실제 서버 장애가 발생하지
+        않았음에도 헬스체크 실패를 유발할 수 있다.
+        이러한 실패를 즉시 장애로 판정하면 불필요한
+        경보와 운영 대응이 발생할 수 있다.
+    </p>
+
+    <p>
+        본 연구는 서로 다른 두 헬스체크 판정 정책을
+        동일한 실험 환경에서 비교하여 장애 오탐 빈도와
+        실제 장애 감지 시간 사이의 상충 관계를 분석한다.
+    </p>
+
+    <div class="research-hypothesis">
+        <div class="eyebrow">RESEARCH HYPOTHESIS</div>
+        <p>
+            패킷 손실 환경에서 '1초 주기·3회 연속 실패'
+            판정 정책은 '3초 주기·1회 실패' 판정 정책보다
+            장애 오탐이 적고, 평균 장애 감지 시간은
+            더 길 것이다.
+        </p>
+    </div>
+</article>
+
+<article class="panel analysis-section research-section">
+    <div class="panel-heading">
+        <h2>System Architecture</h2>
+        <p>격리된 가상 네트워크 기반 실험 환경</p>
+    </div>
+
+    <div class="architecture-host">
+
+        <div class="architecture-label">
+            VMWARE WORKSTATION · UBUNTU SERVER 22.04
+        </div>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-node">
+                <span class="eyebrow">MONITOR NAMESPACE</span>
+                <h3>ns-monitor</h3>
+                <code>10.200.0.1/24</code>
+                <hr>
+                <p>experiment.py</p>
+                <p>HTTP Health Check</p>
+                <p>veth-mon</p>
+            </div>
+
+            <div class="architecture-link">
+                <span>Linux NetEm</span>
+                <strong>────────→</strong>
+                <span>0% / 5% / 10% Loss</span>
+                <small>Monitor → Server</small>
+            </div>
+
+            <div class="architecture-node">
+                <span class="eyebrow">SERVER NAMESPACE</span>
+                <h3>ns-server</h3>
+                <code>10.200.0.2/24</code>
+                <hr>
+                <p>health_server.py</p>
+                <p>HTTP :8080/health</p>
+                <p>veth-srv</p>
+            </div>
+
+        </div>
+
+        <div class="architecture-output">
+            checks.csv · trials.csv · metadata.json · server logs
+        </div>
+
+    </div>
+
+    <p class="analysis-note">
+        패킷 손실은 모니터에서 서버로 향하는 송신 방향에
+        적용한다. 설정된 패킷 손실률과 HTTP 검사 실패율은
+        동일한 지표가 아니다.
+    </p>
+</article>
+
+<article class="panel analysis-section research-section">
+    <div class="panel-heading">
+        <h2>Experiment Design</h2>
+        <p>독립변수 및 실험 조건</p>
+    </div>
+
+    <div class="research-policy-grid">
+
+        <div class="research-policy policy-a">
+            <span class="eyebrow">POLICY A</span>
+            <h3>Consecutive Failure Detection</h3>
+            <p>1초 주기 · 3회 연속 실패</p>
+        </div>
+
+        <div class="research-policy policy-b">
+            <span class="eyebrow">POLICY B</span>
+            <h3>Single Failure Detection</h3>
+            <p>3초 주기 · 1회 실패</p>
+        </div>
+
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Condition</th>
+                    <th>Policy</th>
+                    <th>Packet Loss</th>
+                    <th>Repetitions</th>
+                    <th>Normal Duration</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for loss in [0, 5, 10] %}
+                    {% for policy in ["A", "B"] %}
+                    <tr>
+                        <td>{{ policy }}-{{ loss }}</td>
+                        <td>Policy {{ policy }}</td>
+                        <td>{{ loss }}%</td>
+                        <td>10</td>
+                        <td>300 s</td>
+                    </tr>
+                    {% endfor %}
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <p class="analysis-note">
+        총 6개 조건 × 10회 = 60회 본실험.
+        예비 실험 6회는 최종 가설 판정에서 제외한다.
+    </p>
+
+    <h3 class="research-subheading">
+        Operational Definitions
+    </h3>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Definition</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>False Alarm</td>
+                    <td>
+                        정상 운영 중 UP → DOWN 상태 전환 횟수
+                    </td>
+                </tr>
+                <tr>
+                    <td>Detection Time</td>
+                    <td>
+                        서버 종료 확인부터 DOWN 판정까지의 시간
+                    </td>
+                </tr>
+                <tr>
+                    <td>Already Down</td>
+                    <td>
+                        실제 장애 발생 이전부터 DOWN 상태인 경우
+                    </td>
+                </tr>
+                <tr>
+                    <td>Not Detected</td>
+                    <td>
+                        서버 종료 후 제한 시간 내 장애 미감지
+                    </td>
+                </tr>
+                <tr>
+                    <td>HTTP Failure Rate</td>
+                    <td>
+                        정상 운영 중 검사 실패 횟수 / 전체 정상 운영 검사 횟수 × 100
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</article>
+
+<article class="panel analysis-section research-section">
+    <div class="panel-heading">
+        <h2>Research Methodology</h2>
+        <p>실험 수행 및 데이터 분석 절차</p>
+    </div>
+
+    <div class="research-methods">
+
+        {% for number, title, desc in [
+            ("01", "Environment Setup", "Namespace 및 가상 네트워크 구성"),
+            ("02", "Pilot Experiment", "6회 예비 실험 및 절차 검증"),
+            ("03", "Full Experiment", "조건별 10회 반복 및 순서 무작위화"),
+            ("04", "Data Collection", "원본 CSV 및 서버 로그 저장"),
+            ("05", "Data Validation", "원본 일관성 및 SHA-256 검증"),
+            ("06", "Statistical Analysis", "기술통계 및 조건별 가설 판정")
+        ] %}
+
+        <div class="research-method">
+            <span>{{ number }}</span>
+            <div>
+                <h3>{{ title }}</h3>
+                <p>{{ desc }}</p>
+            </div>
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    <h3 class="research-subheading">
+        Hypothesis Evaluation Criteria
+    </h3>
+
+    <p>
+        패킷 손실률 5%와 10%에서 정책 A의 평균 오탐
+        횟수가 정책 B보다 적고, 평균 장애 감지 시간이
+        더 긴지를 각각 비교한다.
+    </p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Verdict</th>
+                    <th>Criteria</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SUPPORTED</td>
+                    <td>두 손실 조건 모두 가설 방향 충족</td>
+                </tr>
+                <tr>
+                    <td>PARTIALLY_SUPPORTED</td>
+                    <td>한 손실 조건에서만 가설 방향 충족</td>
+                </tr>
+                <tr>
+                    <td>NOT_SUPPORTED</td>
+                    <td>두 손실 조건 모두 가설 방향 미충족</td>
+                </tr>
+                <tr>
+                    <td>INCONCLUSIVE</td>
+                    <td>판정에 필요한 평균값을 계산할 수 없음</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="analysis-note">
+        0% 손실 조건은 기준선으로 사용한다.
+        ALREADY_DOWN 및 NOT_DETECTED의 감지 시간은
+        0으로 대체하지 않는다.
+        가설 판정은 기술통계 기반이며 통계적 유의성을
+        의미하지 않는다.
+    </p>
+</article>
+
+<article class="panel analysis-section research-section">
+    <div class="panel-heading">
+        <h2>References</h2>
+        <p>장애 감지 및 신뢰성 관련 선행 연구</p>
+    </div>
+
+    <div class="reference-item">
+        <span>[1] · 2002 · IEEE TRANSACTIONS ON COMPUTERS</span>
+        <h3>On the Quality of Service of Failure Detectors</h3>
+        <p>W. Chen, S. Toueg, and M. K. Aguilera</p>
+        <p>장애 감지기의 정확성과 감지 시간 평가에 관한 연구</p>
+        <a href="https://doi.org/10.1109/TC.2002.1004595"
+           target="_blank" rel="noopener noreferrer">
+            DOI / Publisher →
+        </a>
+    </div>
+
+    <div class="reference-item">
+        <span>[2] · 2005 · DSN</span>
+        <h3>
+            Experimental Evaluation of the QoS of
+            Failure Detectors on Wide Area Network
+        </h3>
+        <p>L. Falai and A. Bondavalli</p>
+        <p>광역 네트워크 환경에서 장애 감지기의 실험적 성능 평가</p>
+        <a href="https://doi.org/10.1109/DSN.2005.47"
+           target="_blank" rel="noopener noreferrer">
+            DOI / Publisher →
+        </a>
+    </div>
+
+    <div class="reference-item">
+        <span>[3] · 2004 · JAIST TECHNICAL REPORT</span>
+        <h3>The φ Accrual Failure Detector</h3>
+        <p>N. Hayashibara, X. Défago, R. Yared, and T. Katayama</p>
+        <p>장애 의심 수준을 연속적인 값으로 표현하는 감지 방식</p>
+        <a href="https://hdl.handle.net/10119/4784"
+           target="_blank" rel="noopener noreferrer">
+            Repository / Original Report →
+        </a>
+    </div>
+
+    <p class="analysis-note">
+        선행 연구의 서지정보와 관련성을 정리한 목록이다.
+        최종 논문의 참고문헌과 함께 확인할 수 있다.
+    </p>
+</article>
+
+<article class="panel analysis-section research-section">
+    <div class="panel-heading">
+        <h2>Research Documents</h2>
+        <p>연구 산출물 및 재현성 자료</p>
+    </div>
+
+    {% for title, desc, destination in [
+        ("Research Paper", "최종 연구 논문 · PDF", "paper"),
+        ("Research Process", "AI 협업 및 연구 과정 기록 · PDF", "process"),
+        ("Reproducibility Guide", "실험 환경 구축 및 재현 절차 · PDF", "reproduction"),
+        ("Research Package", "원본 데이터, 코드 및 분석 결과 안내", "readme")
+    ] %}
+
+    <div class="research-document">
+        <div>
+            <h3>{{ title }}</h3>
+            <p>{{ desc }}</p>
+        </div>
+        <a class="document-link" href="{{ url_for('research_document', name=destination) }}" target="_blank" rel="noopener noreferrer">Open document →</a>
+    </div>
+
+    {% endfor %}
+
+    <p class="analysis-note">
+        본실험 검증을 마친 최종 자료이다. 원본 데이터와 실행 코드는 제출 ZIP에서 확인할 수 있다.
+    </p>
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Experimental Network Reliability Research
+</footer>
+
+{% endblock %}

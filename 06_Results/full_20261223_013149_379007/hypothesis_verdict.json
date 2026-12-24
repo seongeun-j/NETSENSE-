@@ -1,0 +1,8 @@
+{
+  "mode": "full",
+  "evaluation_type": "descriptive",
+  "overall_verdict": "SUPPORTED",
+  "supported_conditions": 2,
+  "target_conditions": 2,
+  "pilot_only": false
+}

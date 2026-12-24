@@ -1,0 +1,156 @@
+
+{% extends "base.html" %}
+
+{% block breadcrumb %}Trial Explorer{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">EXPERIMENT INVESTIGATION</div>
+        <h1>Trial Explorer</h1>
+        <p class="subtitle">
+            개별 실험 기록 및 장애 판정 결과 탐색
+        </p>
+    </div>
+
+    <div class="dataset-control">
+        <label for="dataset">Experiment Dataset</label>
+        <select id="dataset"></select>
+    </div>
+</div>
+
+<div class="dataset-banner">
+    <span id="mode-label">Loading...</span>
+    <span id="dataset-name"></span>
+</div>
+
+<div id="error-message" hidden></div>
+
+<article class="panel analysis-section">
+    <div class="panel-heading">
+        <h2>Experiment Filters</h2>
+        <p>정책, 패킷 손실률, 장애 감지 결과별 검색</p>
+    </div>
+
+    <div class="filter-grid">
+
+        <div class="filter-field">
+            <label for="policy-filter">Health Check Policy</label>
+            <select id="policy-filter">
+                <option value="">All Policies</option>
+                <option value="A">Policy A</option>
+                <option value="B">Policy B</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label for="loss-filter">Packet Loss</label>
+            <select id="loss-filter">
+                <option value="">All Conditions</option>
+                <option value="0">0%</option>
+                <option value="5">5%</option>
+                <option value="10">10%</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label for="status-filter">Detection Status</label>
+            <select id="status-filter">
+                <option value="">All Statuses</option>
+                <option value="DETECTED">Detected</option>
+                <option value="ALREADY_DOWN">Already Down</option>
+                <option value="NOT_DETECTED">Not Detected</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label for="alarm-filter">False Alarm</label>
+            <select id="alarm-filter">
+                <option value="">All Trials</option>
+                <option value="yes">With False Alarms</option>
+                <option value="no">Without False Alarms</option>
+            </select>
+        </div>
+
+    </div>
+
+    <div class="filter-actions">
+        <span id="record-count">0 records</span>
+        <button id="reset-filters">Reset Filters</button>
+        <button id="export-csv">Export CSV</button>
+    </div>
+</article>
+
+<div class="kpi-grid">
+
+    <article class="panel kpi">
+        <span class="kpi-label">MATCHED TRIALS</span>
+        <strong id="matched-trials">—</strong>
+        <span class="kpi-desc">검색 조건에 해당하는 실험</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">FALSE ALARMS</span>
+        <strong id="matched-alarms">—</strong>
+        <span class="kpi-desc">검색 결과 내 전체 오탐</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">DETECTED</span>
+        <strong id="matched-detected">—</strong>
+        <span class="kpi-desc">실제 장애 감지 성공</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">MEAN DETECTION TIME</span>
+        <strong id="matched-time">—</strong>
+        <span class="kpi-desc">유효 감지 시간 기준</span>
+    </article>
+
+</div>
+
+<article class="panel">
+    <div class="panel-heading">
+        <h2>Experiment Records</h2>
+        <p>View Timeline을 선택하면 상세 이벤트를 확인할 수 있습니다.</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Trial ID</th>
+                    <th>Policy</th>
+                    <th>Loss</th>
+                    <th>Duration</th>
+                    <th>Checks</th>
+                    <th>Failures</th>
+                    <th>False Alarms</th>
+                    <th>Pre-fault</th>
+                    <th>Status</th>
+                    <th>Detection Time</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="trial-table"></tbody>
+        </table>
+    </div>
+
+    <p class="analysis-note">
+        ALREADY_DOWN: 실제 장애 발생 이전에 이미 DOWN 상태였던 실험<br>
+        NOT_DETECTED: 관찰 제한 시간 내 장애를 감지하지 못한 실험<br>
+        N/A: 유효한 장애 감지 시간이 존재하지 않는 경우
+    </p>
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Individual Experiment Investigation
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/trials.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,184 @@
+
+{% extends "base.html" %}
+
+{% block breadcrumb %}Data Integrity{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">RESEARCH DATA VERIFICATION</div>
+        <h1>Data Integrity</h1>
+        <p class="subtitle">
+            연구 데이터 무결성 및 재현성 검증
+        </p>
+    </div>
+
+    <div class="dataset-control">
+        <label>Experiment Dataset</label>
+        <select id="dataset"></select>
+    </div>
+</div>
+
+<div class="dataset-banner">
+    <span id="mode-label">Loading...</span>
+    <span id="dataset-name"></span>
+</div>
+
+<div id="error-message" hidden></div>
+
+<div class="kpi-grid">
+
+    <article class="panel kpi">
+        <span class="kpi-label">SOURCE FILES</span>
+        <strong id="source-files">—</strong>
+        <span class="kpi-desc">원본 검증 대상 파일</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">HASH MATCH</span>
+        <strong id="hash-match">—</strong>
+        <span class="kpi-desc">SHA-256 일치 파일</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">VALIDATION CHECKS</span>
+        <strong id="validation-count">—</strong>
+        <span class="kpi-desc">기존 데이터 검증 항목</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">INTEGRITY STATUS</span>
+        <strong id="integrity-status">—</strong>
+        <span class="kpi-desc">종합 무결성 검증 상태</span>
+    </article>
+
+</div>
+
+<article class="panel analysis-section">
+
+    <div class="panel-heading">
+        <h2>Verification Method</h2>
+        <p>데이터 무결성 검증 절차</p>
+    </div>
+
+    <div class="verification-flow">
+
+        <div class="verification-step">
+            <span>01 · BASELINE</span>
+            <h3>Reference Hash</h3>
+            <p>기존 분석 과정에서 저장한 SHA-256 기준값</p>
+        </div>
+
+        <div class="verification-arrow">→</div>
+
+        <div class="verification-step">
+            <span>02 · COMPUTE</span>
+            <h3>Current Hash</h3>
+            <p>현재 원본 파일의 SHA-256 재계산</p>
+        </div>
+
+        <div class="verification-arrow">→</div>
+
+        <div class="verification-step">
+            <span>03 · COMPARE</span>
+            <h3>Integrity Check</h3>
+            <p>기준 해시와 현재 해시 비교</p>
+        </div>
+
+    </div>
+
+    <p class="analysis-note">
+        SHA-256 일치는 기준값 생성 이후 파일 내용이
+        변경되지 않았음을 확인하는 데 사용합니다.
+        실험 자체의 진실성까지 보증하는 것은 아닙니다.
+    </p>
+
+</article>
+
+<article class="panel analysis-section">
+
+    <div class="panel-heading">
+        <h2>Source File Verification</h2>
+        <p>현재 원본 파일과 기존 해시 기준값 비교</p>
+    </div>
+
+    <div class="integrity-actions">
+        <span id="verified-at">—</span>
+        <button id="verify-button">Verify Again</button>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>File</th>
+                    <th>Reference SHA-256</th>
+                    <th>Current SHA-256</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="hash-table"></tbody>
+        </table>
+    </div>
+
+    <p class="analysis-note">
+        해시값에 마우스를 올리면 전체 SHA-256 값을
+        확인할 수 있습니다.
+    </p>
+
+</article>
+
+<article class="panel analysis-section">
+
+    <div class="panel-heading">
+        <h2>Validation Report</h2>
+        <p>데이터 분석 단계에서 저장된 검증 결과</p>
+    </div>
+
+    <div class="validation-summary">
+        <div>
+            <span>Passed Checks</span>
+            <strong id="passed-count">—</strong>
+        </div>
+
+        <div>
+            <span>Failed Checks</span>
+            <strong id="failed-count">—</strong>
+        </div>
+    </div>
+
+    <div class="validation-track">
+        <div id="validation-progress"></div>
+    </div>
+
+    <div class="table-wrap validation-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Validation Item</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+            <tbody id="validation-table"></tbody>
+        </table>
+    </div>
+
+    <p class="analysis-note">
+        이 보고서는 이전 분석 단계에서 생성된 기록입니다.
+        Verify Again은 현재 파일의 해시를 재검증하며,
+        전체 데이터 분석 검증 스크립트를 다시 실행하지는 않습니다.
+    </p>
+
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Research Data Integrity
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/integrity.js') }}"></script>
+{% endblock %}

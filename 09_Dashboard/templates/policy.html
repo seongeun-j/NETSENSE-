@@ -1,0 +1,189 @@
+
+{% extends "base.html" %}
+
+{% block breadcrumb %}Policy Analysis{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">PERFORMANCE COMPARISON</div>
+        <h1>Policy Analysis</h1>
+        <p class="subtitle">
+            헬스체크 판정 정책별 신뢰성 및 장애 감지 성능 비교
+        </p>
+    </div>
+
+    <div class="dataset-control">
+        <label for="dataset">Experiment Dataset</label>
+        <select id="dataset"></select>
+    </div>
+</div>
+
+<div class="dataset-banner">
+    <span id="mode-label">Loading...</span>
+    <span id="dataset-name"></span>
+</div>
+
+<div id="error-message" hidden></div>
+
+<div class="chart-grid">
+
+    <article class="panel policy-card policy-card-a">
+        <div class="panel-heading">
+            <div class="eyebrow">POLICY A</div>
+            <h2>Consecutive Failure Detection</h2>
+            <p>연속 실패 기반 장애 판정</p>
+        </div>
+
+        <div class="policy-config">
+            <div>
+                <small>Check Interval</small>
+                <strong>1 s</strong>
+            </div>
+            <div>
+                <small>Failure Threshold</small>
+                <strong>3</strong>
+            </div>
+        </div>
+
+        <div id="policy-a-stats"></div>
+    </article>
+
+    <article class="panel policy-card policy-card-b">
+        <div class="panel-heading">
+            <div class="eyebrow">POLICY B</div>
+            <h2>Single Failure Detection</h2>
+            <p>단일 실패 기반 장애 판정</p>
+        </div>
+
+        <div class="policy-config">
+            <div>
+                <small>Check Interval</small>
+                <strong>3 s</strong>
+            </div>
+            <div>
+                <small>Failure Threshold</small>
+                <strong>1</strong>
+            </div>
+        </div>
+
+        <div id="policy-b-stats"></div>
+    </article>
+
+</div>
+
+<div class="chart-grid">
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>False Alarm Frequency</h2>
+            <p>조건별 평균 장애 오탐 횟수</p>
+        </div>
+        <div class="chart-area">
+            <canvas id="alarm-chart"></canvas>
+        </div>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Mean Detection Time</h2>
+            <p>감지 성공 실험의 평균 장애 감지 시간</p>
+        </div>
+        <div class="chart-area">
+            <canvas id="detection-chart"></canvas>
+        </div>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>HTTP Check Failure Rate</h2>
+            <p>정상 운영 구간의 HTTP 검사 실패율</p>
+        </div>
+        <div class="chart-area">
+            <canvas id="failure-chart"></canvas>
+        </div>
+        <p class="analysis-note">
+            설정된 패킷 손실률과 실제 HTTP 검사 실패율은
+            서로 다른 지표입니다.
+        </p>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Detection Outcome</h2>
+            <p>정책별 실제 장애 감지 결과</p>
+        </div>
+        <div class="chart-area">
+            <canvas id="outcome-chart"></canvas>
+        </div>
+    </article>
+
+</div>
+
+<article class="panel analysis-section">
+    <div class="panel-heading">
+        <h2>Condition Comparison</h2>
+        <p>6개 실험 조건별 상세 통계</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Loss</th>
+                    <th>Policy</th>
+                    <th>Trials</th>
+                    <th>Mean Alarms</th>
+                    <th>Alarm SD</th>
+                    <th>Valid n</th>
+                    <th>Mean Time</th>
+                    <th>Median</th>
+                    <th>Time SD</th>
+                    <th>HTTP Fail %</th>
+                </tr>
+            </thead>
+            <tbody id="condition-table"></tbody>
+        </table>
+    </div>
+
+    <p class="analysis-note">
+        SD: 표본 표준편차 · Valid n: 유효 감지 시간 표본 수<br>
+        N/A: 계산할 수 없는 값. 표본이 1개인 경우
+        표준편차는 N/A로 표시합니다.
+    </p>
+</article>
+
+<article class="panel analysis-section">
+    <div class="panel-heading">
+        <h2>Policy Trade-off</h2>
+        <p>정책 A와 정책 B의 조건별 성능 차이</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Packet Loss</th>
+                    <th>Alarm Difference (A − B)</th>
+                    <th>Time Difference (A − B)</th>
+                    <th>Observed Pattern</th>
+                </tr>
+            </thead>
+            <tbody id="difference-table"></tbody>
+        </table>
+    </div>
+
+    <p id="analysis-disclaimer" class="analysis-note"></p>
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Policy Performance Analytics
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/policy.js') }}"></script>
+{% endblock %}

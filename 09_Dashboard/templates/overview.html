@@ -1,0 +1,166 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">NETWORK RELIABILITY ANALYTICS</div>
+        <h1>Experiment Overview</h1>
+        <p class="subtitle">
+            패킷 손실 환경에서의 헬스체크 정책 및 장애 감지 성능 분석
+        </p>
+    </div>
+
+    <div class="dataset-control">
+        <label for="dataset">Experiment Dataset</label>
+        <select id="dataset"></select>
+    </div>
+</div>
+
+<div class="dataset-banner">
+    <span id="mode-label">Loading...</span>
+    <span id="dataset-name"></span>
+</div>
+
+<div id="error-message" hidden></div>
+
+<div class="kpi-grid">
+    <article class="panel kpi">
+        <span class="kpi-label">TOTAL TRIALS</span>
+        <strong id="total-trials">—</strong>
+        <span class="kpi-desc">전체 완료 실험</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">HEALTH CHECKS</span>
+        <strong id="total-checks">—</strong>
+        <span class="kpi-desc">헬스체크 기록</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">FALSE ALARMS</span>
+        <strong id="false-alarms">—</strong>
+        <span class="kpi-desc">정상 운영 중 장애 오탐</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">MEAN DETECTION TIME</span>
+        <strong id="detection-time">—</strong>
+        <span class="kpi-desc">감지 성공 실험 기준</span>
+    </article>
+</div>
+
+<div class="chart-grid">
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>False Alarm Comparison</h2>
+            <p>패킷 손실률별 평균 장애 오탐 횟수</p>
+        </div>
+        <div class="chart-area">
+            <canvas id="alarm-chart"></canvas>
+        </div>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Failure Detection Time</h2>
+            <p>패킷 손실률별 평균 장애 감지 시간</p>
+        </div>
+        <div class="chart-area">
+            <canvas id="detection-chart"></canvas>
+        </div>
+    </article>
+</div>
+
+<div class="chart-grid">
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Detection Status</h2>
+            <p>실제 장애 발생 이후의 판정 결과</p>
+        </div>
+
+        <div class="status-row">
+            <span>Detected</span>
+            <strong id="detected-count">—</strong>
+        </div>
+        <div class="progress-track">
+            <div id="detected-bar" class="progress-fill"></div>
+        </div>
+
+        <div class="status-row">
+            <span>Already Down</span>
+            <strong id="already-down">—</strong>
+        </div>
+
+        <div class="status-row">
+            <span>Not Detected</span>
+            <strong id="not-detected">—</strong>
+        </div>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Research Hypothesis</h2>
+            <p>헬스체크 판정 정책 비교</p>
+        </div>
+
+        <div class="policy-description">
+            <div>
+                <span class="policy-dot policy-a"></span>
+                <strong>Policy A</strong>
+                <p>1초 주기 · 3회 연속 실패</p>
+            </div>
+            <div>
+                <span class="policy-dot policy-b"></span>
+                <strong>Policy B</strong>
+                <p>3초 주기 · 1회 실패</p>
+            </div>
+        </div>
+
+        <p class="hypothesis-text">
+            패킷 손실 환경에서 정책 A는 정책 B보다
+            장애 오탐이 적고 평균 장애 감지 시간은 더 길 것이다.
+        </p>
+
+        <div id="research-status" class="research-status">
+            최종 분석 대기
+        </div>
+    </article>
+</div>
+
+<article class="panel">
+    <div class="panel-heading">
+        <h2>Recent Experiment Records</h2>
+        <p>최근 완료된 실험 기록</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Trial</th>
+                    <th>Policy</th>
+                    <th>Packet Loss</th>
+                    <th>Checks</th>
+                    <th>Failures</th>
+                    <th>False Alarms</th>
+                    <th>Status</th>
+                    <th>Detection Time</th>
+                </tr>
+            </thead>
+            <tbody id="trial-table"></tbody>
+        </table>
+    </div>
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Experimental Network Reliability Research
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/overview.js') }}"></script>
+{% endblock %}

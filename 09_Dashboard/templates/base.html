@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETSENSE | Network Reliability Lab</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-mark">N</div>
+            <div>
+                <strong>NETSENSE</strong>
+                <small>NETWORK RELIABILITY LAB</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+           <a href="/"
+ 		  class="{{ 'active' if request.path == '/' else '' }}">
+		    Overview
+	   </a>
+
+           <a href="/policy"
+		   class="{{ 'active' if request.path == '/policy' else '' }}">
+    			Policy Analysis		
+	    </a>
+            <a href="/trials"
+ 		  class="{{ 'active' if request.path == '/trials' else '' }}">
+   			 Trial Explorer
+	    </a>
+
+	    <a href="/timeline"
+   		  class="{{ 'active' if request.path == '/timeline' else '' }}">
+    			Event Timeline
+	    </a>
+            <a href="/logs"
+ 		  class="{{ 'active' if request.path == '/logs' else '' }}">
+    			Health Logs
+	    </a>	
+            <a href="/integrity"
+ 		  class="{{ 'active' if request.path == '/integrity' else '' }}">
+ 		   Data Integrity
+	    </a>
+            <a href="/research"
+ 		  class="{{ 'active' if request.path == '/research' else '' }}">
+    			Research
+	    </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            NETSENSE Research Project
+            <small>2026 · 정성은</small>
+        </div>
+    </aside>
+
+    <main class="workspace">
+        <header class="topbar">
+            <span>
+   		 Research Lab /
+   		 {% block breadcrumb %}Overview{% endblock %}
+	    </span>
+            <button id="theme-toggle">Light mode</button>
+        </header>
+
+        <section class="content">
+            {% block content %}{% endblock %}
+        </section>
+    </main>
+
+    <script>
+        const root = document.documentElement;
+        const button = document.getElementById("theme-toggle");
+
+        function applyTheme(theme) {
+            root.dataset.theme = theme;
+            button.textContent =
+                theme === "dark" ? "Light mode" : "Dark mode";
+        }
+
+        applyTheme(localStorage.getItem("netsense-theme") || "dark");
+
+        button.addEventListener("click", () => {
+            const theme =
+                root.dataset.theme === "dark" ? "light" : "dark";
+
+            localStorage.setItem("netsense-theme", theme);
+            applyTheme(theme);
+        });
+    </script>
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>

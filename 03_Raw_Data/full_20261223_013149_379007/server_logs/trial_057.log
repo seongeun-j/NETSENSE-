@@ -1,0 +1,107 @@
+NETSENSE Health Server Started
+10.200.0.1 - - [23/Dec/2026 06:14:50] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:14:51] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:14:54] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:14:57] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:00] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:03] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:06] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:09] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:12] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:15] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:18] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:22] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:24] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:27] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:30] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:33] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:36] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:39] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:45] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:48] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:51] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:15:57] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:00] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:03] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:06] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:12] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:15] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:19] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:21] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:24] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:27] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:30] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:36] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:40] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:42] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:45] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:48] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:51] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:55] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:16:57] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:03] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:06] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:09] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:12] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:15] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:18] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:21] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:24] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:27] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:30] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:34] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:39] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:43] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:45] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:48] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:54] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:17:57] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:03] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:06] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:09] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:12] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:15] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:18] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:22] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:24] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:27] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:30] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:33] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:36] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:39] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:45] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:48] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:52] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('10.200.0.1', 40394)
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.10/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.10/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/usr/lib/python3.10/http/server.py", line 433, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.10/http/server.py", line 421, in handle_one_request
+    method()
+  File "/home/netsense/NETSENSE/src/health_server.py", line 17, in do_GET
+    self.wfile.write(body)
+  File "/usr/lib/python3.10/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+10.200.0.1 - - [23/Dec/2026 06:18:54] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:18:57] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:03] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:07] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:09] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:16] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:18] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:21] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:28] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:30] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:36] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:39] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:42] "GET /health HTTP/1.1" 200 -
+10.200.0.1 - - [23/Dec/2026 06:19:45] "GET /health HTTP/1.1" 200 -

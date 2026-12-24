@@ -1,0 +1,38 @@
+===== NETSENSE ENVIRONMENT =====
+2026-12-23T01:26:01+00:00
+netsense-lab
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+5.15.0-217-generic
+2
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       276Mi       921Mi       3.0Mi       729Mi       1.5Gi
+Swap:          2.0Gi          0B       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        25G  4.9G   19G  22% /
+Python 3.10.12
+tc utility, iproute2-5.15.0, libbpf 0.5.0
+===== NETWORK =====
+ns-server (id: 2)
+ns-monitor (id: 0)
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+veth-mon@if5     UP             10.200.0.1/24 fe80::f8e5:68ff:feab:2682/64 
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+veth-srv@if6     UP             10.200.0.2/24 fe80::94f8:29ff:fe46:9cd1/64 
+===== NETEM =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== SOURCE CHECKSUM =====
+82b176152164a50e4aa3936e2cf18771ce7997c461c46844d365e161fbc2a510  src/health_monitor.py
+26175e388ffc1b13d249dbf4899ab95bdace0e17e87ee99da08da2ef728ecd80  src/health_server.py
+34fc4ecca09fc5cd64dd47945918e20f794a42aacc5dd81f72b2f5875465a81f  scripts/set_loss.sh
+2f6799a9d32d1c9a3421c55ef4c688afcb12d7ca641660aa0c7c2c81f40e6655  scripts/setup_network.sh

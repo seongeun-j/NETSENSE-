@@ -1,0 +1,15 @@
+NETSENSE 제출용 데이터 재분석 검증
+검증일: 2026-12-23
+환경: Linux, Python 3.12.16 / pandas 2.2.3 / numpy 2.3.5 / matplotlib 3.10.8 / scipy 1.17.0
+기존 제출용 원본과 분석 스크립트를 별도 경로에서 재실행.
+예비 및 본실험에서 아래 6개 산출물 각각 기존 내용과 일치.
+- validation_report.csv: PASS (pilot 26, full 134)
+- condition_summary.csv: PASS (수치 비교 허용 오차 atol=rtol=1e-6)
+- hypothesis_evaluation.csv: PASS (수치 비교 허용 오차 atol=rtol=1e-6)
+- timing_summary.csv: PASS (수치 비교 허용 오차 atol=rtol=1e-6)
+- hypothesis_verdict.json: PASS
+- source_hashes.json: PASS
+plot_results.py: 예비/본실험 각 PNG 5개 및 SVG 5개 생성 확인.
+새 논문 그림 생성 스크립트: PNG 9개 재생성 및 기존 논문 그림 파일과 동일 해시 확인(같은 생성 환경).
+본 확인은 분석 재실행이며, Ubuntu에서 신규 실험 60회를 다시 수행하거나 Windows에서 신규 환경을 설치한 것은 아님.
+기존 그래프와 플랫폼 간 출력 바이트의 동일성을 보장하지 않음.

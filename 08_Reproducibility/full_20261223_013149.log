@@ -1,0 +1,422 @@
+OUTPUT: /home/netsense/NETSENSE/data/raw/full_20261223_013149_379007
+[1/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [1, 'A', 5, 300, 300, 19, 0, 'UP', 'DETECTED', 300.004898, 2.083704]
+[2/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [2, 'B', 5, 300, 100, 4, 4, 'UP', 'DETECTED', 300.00492, 1.577577]
+[3/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [3, 'B', 5, 300, 100, 5, 5, 'UP', 'DETECTED', 300.003618, 1.719622]
+[4/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [4, 'A', 10, 300, 300, 34, 0, 'UP', 'DETECTED', 300.002107, 2.945057]
+[5/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [5, 'A', 5, 300, 300, 19, 0, 'UP', 'DETECTED', 300.002955, 2.605446]
+[6/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+RESULT: [6, 'B', 5, 300, 100, 8, 8, 'DOWN', 'ALREADY_DOWN', 300.001766, '']
+[7/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [7, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.003249, 1.189909]
+[8/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [8, 'A', 10, 300, 300, 25, 0, 'UP', 'DETECTED', 300.004317, 2.793433]
+[9/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [9, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.001957, 0.706531]
+[10/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [10, 'B', 10, 300, 100, 10, 10, 'UP', 'DETECTED', 300.004634, 3.133852]
+[11/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [11, 'A', 10, 300, 300, 22, 0, 'UP', 'DETECTED', 300.002828, 2.403082]
+[12/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [12, 'A', 10, 300, 300, 36, 1, 'UP', 'DETECTED', 300.003908, 2.280694]
+[13/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [13, 'B', 5, 300, 100, 3, 3, 'UP', 'DETECTED', 300.002968, 1.83761]
+[14/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [14, 'B', 5, 300, 100, 8, 8, 'UP', 'DETECTED', 300.00552, 1.448343]
+[15/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [15, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.004627, 0.49458]
+[16/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [16, 'A', 10, 300, 300, 36, 0, 'UP', 'DETECTED', 300.005324, 3.227446]
+[17/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [17, 'A', 5, 300, 300, 14, 0, 'UP', 'DETECTED', 300.002413, 2.552375]
+[18/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [18, 'A', 10, 300, 300, 20, 0, 'UP', 'DETECTED', 300.004962, 2.007075]
+[19/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [19, 'A', 5, 300, 300, 17, 0, 'UP', 'DETECTED', 300.00266, 2.251373]
+[20/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [20, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.004132, 2.861462]
+[21/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [21, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.002312, 2.060713]
+[22/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [22, 'A', 5, 300, 300, 18, 0, 'UP', 'DETECTED', 300.004573, 2.150536]
+[23/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [23, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.004973, 2.060369]
+[24/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [24, 'A', 5, 300, 300, 24, 0, 'UP', 'DETECTED', 300.004185, 1.031343]
+[25/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [25, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.003674, 1.714597]
+[26/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [26, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.004093, 2.493224]
+[27/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [27, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.001779, 2.9829]
+[28/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [28, 'A', 10, 300, 300, 26, 0, 'UP', 'DETECTED', 300.002336, 3.049912]
+[29/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [29, 'A', 10, 300, 300, 31, 0, 'UP', 'DETECTED', 300.002815, 2.507981]
+[30/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [30, 'B', 5, 300, 100, 5, 5, 'UP', 'DETECTED', 300.002925, 2.103909]
+[31/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [31, 'A', 10, 300, 300, 27, 0, 'UP', 'DETECTED', 300.001654, 3.662135]
+[32/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [32, 'B', 10, 300, 100, 12, 11, 'UP', 'DETECTED', 300.003951, 0.973013]
+[33/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [33, 'A', 5, 300, 300, 17, 0, 'UP', 'DETECTED', 300.002618, 2.005054]
+[34/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [34, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.003076, 1.554397]
+[35/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [35, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.001718, 2.826487]
+[36/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [36, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.002055, 2.811575]
+[37/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [37, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.002629, 0.476339]
+[38/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [38, 'B', 10, 300, 100, 11, 10, 'UP', 'DETECTED', 300.004389, 0.195004]
+[39/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [39, 'B', 10, 300, 100, 9, 9, 'UP', 'DETECTED', 300.002892, 1.499326]
+[40/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [40, 'B', 5, 300, 100, 6, 6, 'UP', 'DETECTED', 300.00405, 0.482163]
+[41/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [41, 'A', 5, 300, 300, 11, 0, 'UP', 'DETECTED', 300.003611, 2.894244]
+[42/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [42, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.001887, 2.846372]
+[43/60] Policy=A Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [43, 'A', 10, 300, 300, 39, 0, 'UP', 'DETECTED', 300.001972, 2.518335]
+[44/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [44, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.002511, 2.012199]
+[45/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [45, 'B', 10, 300, 100, 7, 7, 'UP', 'DETECTED', 300.002653, 1.884522]
+[46/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [46, 'A', 5, 300, 300, 18, 0, 'UP', 'DETECTED', 300.001774, 2.736099]
+[47/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [47, 'B', 5, 300, 100, 7, 7, 'UP', 'DETECTED', 300.002318, 2.237049]
+[48/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [48, 'B', 10, 300, 100, 13, 12, 'UP', 'DETECTED', 300.004257, 1.17203]
+[49/60] Policy=A Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [49, 'A', 5, 300, 300, 14, 0, 'UP', 'DETECTED', 300.002523, 2.671163]
+[50/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [50, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.002303, 2.261982]
+[51/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [51, 'B', 10, 300, 100, 11, 11, 'UP', 'DETECTED', 300.003713, 0.909022]
+[52/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [52, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.001939, 2.539306]
+[53/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [53, 'B', 10, 300, 100, 7, 7, 'UP', 'DETECTED', 300.002762, 1.915061]
+[54/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [54, 'B', 5, 300, 100, 7, 7, 'UP', 'DETECTED', 300.004803, 0.093744]
+[55/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+  Server stopped
+RESULT: [55, 'B', 10, 300, 100, 10, 10, 'UP', 'DETECTED', 300.002175, 2.333433]
+[56/60] Policy=A Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [56, 'A', 0, 300, 300, 0, 0, 'UP', 'DETECTED', 300.001844, 2.906147]
+[57/60] Policy=B Loss=10%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 10% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 10%
+RESULT: [57, 'B', 10, 300, 100, 15, 15, 'DOWN', 'ALREADY_DOWN', 300.002867, '']
+[58/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [58, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.002287, 2.596207]
+[59/60] Policy=B Loss=0%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+  Server stopped
+RESULT: [59, 'B', 0, 300, 100, 0, 0, 'UP', 'DETECTED', 300.00359, 0.970902]
+[60/60] Policy=B Loss=5%
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000
+===== PACKET LOSS: 5% =====
+qdisc netem 8002: root refcnt 129 limit 1000 loss 5%
+  Server stopped
+RESULT: [60, 'B', 5, 300, 100, 3, 3, 'UP', 'DETECTED', 300.00253, 2.157704]
+EXPERIMENT COMPLETED
+===== PACKET LOSS: 0% =====
+qdisc netem 8002: root refcnt 129 limit 1000

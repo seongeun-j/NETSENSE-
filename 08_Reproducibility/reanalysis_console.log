@@ -1,0 +1,299 @@
+============================================================
+NETSENSE DATA VALIDATION
+============================================================
+Mode: full
+Source: full_20261223_013149_379007
+Expected trials: 60
+Actual trials: 60
+Raw checks: 12117
+
+[PASS] Total trial count
+[PASS] Unique trial IDs
+[PASS] Sequential trial IDs
+[PASS] Valid policies
+[PASS] Valid packet loss conditions
+[PASS] Balanced experiment conditions
+[PASS] Valid observation duration
+[PASS] Raw trial IDs match summary
+[PASS] Valid request results
+[PASS] Valid service states
+[PASS] Valid experiment phases
+[PASS] Valid fault status
+[PASS] Non-negative response time
+[PASS] Valid request timestamps
+[PASS] Trial 001: raw and summary match
+[PASS] Trial 001: detection time and status
+[PASS] Trial 002: raw and summary match
+[PASS] Trial 002: detection time and status
+[PASS] Trial 003: raw and summary match
+[PASS] Trial 003: detection time and status
+[PASS] Trial 004: raw and summary match
+[PASS] Trial 004: detection time and status
+[PASS] Trial 005: raw and summary match
+[PASS] Trial 005: detection time and status
+[PASS] Trial 006: raw and summary match
+[PASS] Trial 006: detection time and status
+[PASS] Trial 007: raw and summary match
+[PASS] Trial 007: detection time and status
+[PASS] Trial 008: raw and summary match
+[PASS] Trial 008: detection time and status
+[PASS] Trial 009: raw and summary match
+[PASS] Trial 009: detection time and status
+[PASS] Trial 010: raw and summary match
+[PASS] Trial 010: detection time and status
+[PASS] Trial 011: raw and summary match
+[PASS] Trial 011: detection time and status
+[PASS] Trial 012: raw and summary match
+[PASS] Trial 012: detection time and status
+[PASS] Trial 013: raw and summary match
+[PASS] Trial 013: detection time and status
+[PASS] Trial 014: raw and summary match
+[PASS] Trial 014: detection time and status
+[PASS] Trial 015: raw and summary match
+[PASS] Trial 015: detection time and status
+[PASS] Trial 016: raw and summary match
+[PASS] Trial 016: detection time and status
+[PASS] Trial 017: raw and summary match
+[PASS] Trial 017: detection time and status
+[PASS] Trial 018: raw and summary match
+[PASS] Trial 018: detection time and status
+[PASS] Trial 019: raw and summary match
+[PASS] Trial 019: detection time and status
+[PASS] Trial 020: raw and summary match
+[PASS] Trial 020: detection time and status
+[PASS] Trial 021: raw and summary match
+[PASS] Trial 021: detection time and status
+[PASS] Trial 022: raw and summary match
+[PASS] Trial 022: detection time and status
+[PASS] Trial 023: raw and summary match
+[PASS] Trial 023: detection time and status
+[PASS] Trial 024: raw and summary match
+[PASS] Trial 024: detection time and status
+[PASS] Trial 025: raw and summary match
+[PASS] Trial 025: detection time and status
+[PASS] Trial 026: raw and summary match
+[PASS] Trial 026: detection time and status
+[PASS] Trial 027: raw and summary match
+[PASS] Trial 027: detection time and status
+[PASS] Trial 028: raw and summary match
+[PASS] Trial 028: detection time and status
+[PASS] Trial 029: raw and summary match
+[PASS] Trial 029: detection time and status
+[PASS] Trial 030: raw and summary match
+[PASS] Trial 030: detection time and status
+[PASS] Trial 031: raw and summary match
+[PASS] Trial 031: detection time and status
+[PASS] Trial 032: raw and summary match
+[PASS] Trial 032: detection time and status
+[PASS] Trial 033: raw and summary match
+[PASS] Trial 033: detection time and status
+[PASS] Trial 034: raw and summary match
+[PASS] Trial 034: detection time and status
+[PASS] Trial 035: raw and summary match
+[PASS] Trial 035: detection time and status
+[PASS] Trial 036: raw and summary match
+[PASS] Trial 036: detection time and status
+[PASS] Trial 037: raw and summary match
+[PASS] Trial 037: detection time and status
+[PASS] Trial 038: raw and summary match
+[PASS] Trial 038: detection time and status
+[PASS] Trial 039: raw and summary match
+[PASS] Trial 039: detection time and status
+[PASS] Trial 040: raw and summary match
+[PASS] Trial 040: detection time and status
+[PASS] Trial 041: raw and summary match
+[PASS] Trial 041: detection time and status
+[PASS] Trial 042: raw and summary match
+[PASS] Trial 042: detection time and status
+[PASS] Trial 043: raw and summary match
+[PASS] Trial 043: detection time and status
+[PASS] Trial 044: raw and summary match
+[PASS] Trial 044: detection time and status
+[PASS] Trial 045: raw and summary match
+[PASS] Trial 045: detection time and status
+[PASS] Trial 046: raw and summary match
+[PASS] Trial 046: detection time and status
+[PASS] Trial 047: raw and summary match
+[PASS] Trial 047: detection time and status
+[PASS] Trial 048: raw and summary match
+[PASS] Trial 048: detection time and status
+[PASS] Trial 049: raw and summary match
+[PASS] Trial 049: detection time and status
+[PASS] Trial 050: raw and summary match
+[PASS] Trial 050: detection time and status
+[PASS] Trial 051: raw and summary match
+[PASS] Trial 051: detection time and status
+[PASS] Trial 052: raw and summary match
+[PASS] Trial 052: detection time and status
+[PASS] Trial 053: raw and summary match
+[PASS] Trial 053: detection time and status
+[PASS] Trial 054: raw and summary match
+[PASS] Trial 054: detection time and status
+[PASS] Trial 055: raw and summary match
+[PASS] Trial 055: detection time and status
+[PASS] Trial 056: raw and summary match
+[PASS] Trial 056: detection time and status
+[PASS] Trial 057: raw and summary match
+[PASS] Trial 057: detection time and status
+[PASS] Trial 058: raw and summary match
+[PASS] Trial 058: detection time and status
+[PASS] Trial 059: raw and summary match
+[PASS] Trial 059: detection time and status
+[PASS] Trial 060: raw and summary match
+[PASS] Trial 060: detection time and status
+
+============================================================
+PASSED: 134
+FAILED: 0
+REPORT: /tmp/netsense_recheck/results/full_20261223_013149_379007
+ALL DATA VALIDATION CHECKS PASSED
+======================================================================
+NETSENSE DESCRIPTIVE STATISTICS
+======================================================================
+Mode: full
+Trials: 60
+
+policy  loss_percent  trial_count  false_alarm_mean  detection_mean_s  http_failure_percent  detection_valid_n
+     A             0           10               0.0            2.5025                0.0000                 10
+     B             0           10               0.0            1.5342                0.0000                 10
+     A             5           10               0.0            2.2981                5.7000                 10
+     B             5           10               5.6            1.5175                5.6000                  9
+     A            10           10               0.1            2.7395                9.8667                 10
+     B            10           10              10.2            1.5573               10.5000                  9
+
+Maximum timing drift: 0.005519999999989977
+
+OUTPUT: /tmp/netsense_recheck/results/full_20261223_013149_379007
+ANALYSIS COMPLETE
+======================================================================
+NETSENSE HYPOTHESIS EVALUATION
+======================================================================
+Mode: full
+
+Packet loss: 0%
+Alarm difference A-B: 0.0000
+Detection difference A-B: 0.9683s
+Verdict: BASELINE
+
+Packet loss: 5%
+Alarm difference A-B: -5.6000
+Detection difference A-B: 0.7806s
+Verdict: SUPPORTED
+
+Packet loss: 10%
+Alarm difference A-B: -10.1000
+Detection difference A-B: 1.1823s
+Verdict: SUPPORTED
+
+======================================================================
+OVERALL VERDICT: SUPPORTED
+HYPOTHESIS EVALUATION COMPLETE
+SAVED: figure_03_false_alarms
+SAVED: figure_04_detection_time
+SAVED: figure_05_http_failure_rate
+SAVED: figure_06_detection_distribution
+SAVED: figure_07_detection_status
+
+============================================================
+NETSENSE VISUALIZATION V2.1
+MODE: full
+OUTPUT: /tmp/netsense_recheck/figures/full_20261223_013149_379007
+PNG FILES: 5
+SVG FILES: 5
+GRAPH GENERATION COMPLETE
+============================================================
+NETSENSE DATA VALIDATION
+============================================================
+Mode: pilot
+Source: pilot_20261223_012711_557798
+Expected trials: 6
+Actual trials: 6
+Raw checks: 132
+
+[PASS] Total trial count
+[PASS] Unique trial IDs
+[PASS] Sequential trial IDs
+[PASS] Valid policies
+[PASS] Valid packet loss conditions
+[PASS] Balanced experiment conditions
+[PASS] Valid observation duration
+[PASS] Raw trial IDs match summary
+[PASS] Valid request results
+[PASS] Valid service states
+[PASS] Valid experiment phases
+[PASS] Valid fault status
+[PASS] Non-negative response time
+[PASS] Valid request timestamps
+[PASS] Trial 001: raw and summary match
+[PASS] Trial 001: detection time and status
+[PASS] Trial 002: raw and summary match
+[PASS] Trial 002: detection time and status
+[PASS] Trial 003: raw and summary match
+[PASS] Trial 003: detection time and status
+[PASS] Trial 004: raw and summary match
+[PASS] Trial 004: detection time and status
+[PASS] Trial 005: raw and summary match
+[PASS] Trial 005: detection time and status
+[PASS] Trial 006: raw and summary match
+[PASS] Trial 006: detection time and status
+
+============================================================
+PASSED: 26
+FAILED: 0
+REPORT: /tmp/netsense_recheck/results/pilot_20261223_012711_557798
+ALL DATA VALIDATION CHECKS PASSED
+======================================================================
+NETSENSE DESCRIPTIVE STATISTICS
+======================================================================
+Mode: pilot
+Trials: 6
+
+policy  loss_percent  trial_count  false_alarm_mean  detection_mean_s  http_failure_percent  detection_valid_n
+     A             0            1               0.0            2.2725                0.0000                  1
+     B             0            1               0.0            0.4995                0.0000                  1
+     A             5            1               0.0            2.1006                0.0000                  1
+     B             5            1               1.0            0.0800               10.0000                  1
+     A            10            1               0.0            3.3535                6.6667                  1
+     B            10            1               2.0            2.9172               20.0000                  1
+
+Maximum timing drift: 0.004591999999998819
+
+OUTPUT: /tmp/netsense_recheck/results/pilot_20261223_012711_557798
+ANALYSIS COMPLETE
+======================================================================
+NETSENSE HYPOTHESIS EVALUATION
+======================================================================
+Mode: pilot
+
+Packet loss: 0%
+Alarm difference A-B: 0.0000
+Detection difference A-B: 1.7729s
+Verdict: BASELINE
+
+Packet loss: 5%
+Alarm difference A-B: -1.0000
+Detection difference A-B: 2.0206s
+Verdict: SUPPORTED
+
+Packet loss: 10%
+Alarm difference A-B: -2.0000
+Detection difference A-B: 0.4363s
+Verdict: SUPPORTED
+
+======================================================================
+OVERALL VERDICT: SUPPORTED
+PILOT ONLY - NOT A FINAL RESEARCH CONCLUSION
+HYPOTHESIS EVALUATION COMPLETE
+SAVED: figure_03_false_alarms
+SAVED: figure_04_detection_time
+SAVED: figure_05_http_failure_rate
+SAVED: figure_06_detection_distribution
+SAVED: figure_07_detection_status
+
+============================================================
+NETSENSE VISUALIZATION V2.1
+MODE: pilot
+OUTPUT: /tmp/netsense_recheck/figures/pilot_20261223_012711_557798
+PNG FILES: 5
+SVG FILES: 5
+GRAPH GENERATION COMPLETE

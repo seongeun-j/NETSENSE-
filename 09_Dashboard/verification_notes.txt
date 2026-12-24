@@ -1,0 +1,12 @@
+NETSENSE dashboard package verification — 2026-12-23
+Python syntax: PASS (app.py, verify_dashboard.py).
+JavaScript syntax: PASS (6 files).
+Direct data-handler checks (without HTTP runtime): PASS, both datasets.
+Full: 60 trials, 12,117 checks, 63/63 source hashes, 134/134 validation PASS, SUPPORTED.
+Pilot: 6 trials, 132 checks, 9/9 source hashes, 26/26 validation PASS, SUPPORTED.
+Policy condition summaries: all 6 groups per dataset agree with saved condition_summary.csv (rounding tolerance 0.000051).
+Default dataset: full, PASS.
+Research document files: three PDF paths and README path present, PDF signatures verified.
+The execution environment lacks Flask/Jinja and package installation is unavailable.
+Therefore HTTP response, template rendering and browser/chart loading were NOT tested in this environment.
+Run verify_dashboard.py and open the dashboard on the local Windows environment before submission.

@@ -1,0 +1,196 @@
+
+{% extends "base.html" %}
+
+{% block breadcrumb %}Health Logs{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">RAW DATA INVESTIGATION</div>
+        <h1>Health Logs</h1>
+        <p class="subtitle">
+            전체 HTTP 헬스체크 기록 및 오류 분석
+        </p>
+    </div>
+
+    <div class="dataset-control">
+        <label for="dataset">Experiment Dataset</label>
+        <select id="dataset"></select>
+    </div>
+</div>
+
+<div class="dataset-banner">
+    <span id="mode-label">Loading...</span>
+    <span id="dataset-name"></span>
+</div>
+
+<div id="error-message" hidden></div>
+
+<div class="kpi-grid">
+    <article class="panel kpi">
+        <span class="kpi-label">TOTAL CHECKS</span>
+        <strong id="total-checks">—</strong>
+        <span class="kpi-desc">전체 검사 기록</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">NORMAL CHECKS</span>
+        <strong id="normal-checks">—</strong>
+        <span class="kpi-desc">정상 운영 구간</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">NORMAL FAILURES</span>
+        <strong id="normal-failures">—</strong>
+        <span class="kpi-desc">정상 운영 중 검사 실패</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">FAULT PHASE CHECKS</span>
+        <strong id="fault-checks">—</strong>
+        <span class="kpi-desc">서버 중단 이후 검사</span>
+    </article>
+</div>
+
+<article class="panel analysis-section">
+
+    <div class="panel-heading">
+        <h2>Log Filters</h2>
+        <p>원본 검사 기록을 조건별로 검색합니다.</p>
+    </div>
+
+    <div class="filter-grid">
+
+        <div class="filter-field">
+            <label>Policy</label>
+            <select id="policy-filter">
+                <option value="">All Policies</option>
+                <option value="A">Policy A</option>
+                <option value="B">Policy B</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label>Packet Loss</label>
+            <select id="loss-filter">
+                <option value="">All Conditions</option>
+                <option value="0">0%</option>
+                <option value="5">5%</option>
+                <option value="10">10%</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label>Experiment Phase</label>
+            <select id="phase-filter">
+                <option value="">All Phases</option>
+                <option value="NORMAL">Normal</option>
+                <option value="FAULT">Fault</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label>Check Result</label>
+            <select id="result-filter">
+                <option value="">All Results</option>
+                <option value="1">Success</option>
+                <option value="0">Failure</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label>Monitor State</label>
+            <select id="state-filter">
+                <option value="">All States</option>
+                <option value="UP">UP</option>
+                <option value="DOWN">DOWN</option>
+            </select>
+        </div>
+
+        <div class="filter-field">
+            <label>Trial ID</label>
+            <select id="trial-filter">
+                <option value="">All Trials</option>
+            </select>
+        </div>
+
+        <div class="filter-field log-search">
+            <label>Error Reason</label>
+            <input id="reason-filter"
+                   type="search"
+                   placeholder="Search error reason...">
+        </div>
+
+    </div>
+
+    <div class="filter-actions">
+        <span id="record-count">0 records</span>
+        <button id="reset-filters">Reset Filters</button>
+        <button id="export-csv">Export CSV</button>
+    </div>
+
+</article>
+
+<article class="panel">
+
+    <div class="panel-heading">
+        <h2>Health Check Records</h2>
+        <p>원본 CSV 기반 검사 기록 · UTC 기준</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Trial</th>
+                    <th>Policy</th>
+                    <th>Loss</th>
+                    <th>Elapsed</th>
+                    <th>Phase</th>
+                    <th>Result</th>
+                    <th>Duration</th>
+                    <th>Reason</th>
+                    <th>Failures</th>
+                    <th>Previous</th>
+                    <th>State</th>
+                </tr>
+            </thead>
+            <tbody id="log-table"></tbody>
+        </table>
+    </div>
+
+    <div class="pagination">
+        <div class="page-size">
+            <label>Rows per page</label>
+            <select id="page-size">
+                <option value="25">25</option>
+                <option value="50" selected>50</option>
+                <option value="100">100</option>
+            </select>
+        </div>
+
+        <div class="page-controls">
+            <button id="prev-page">Previous</button>
+            <span id="page-info">1 / 1</span>
+            <button id="next-page">Next</button>
+        </div>
+    </div>
+
+    <p class="analysis-note">
+        HTTP 검사 실패와 장애 오탐은 서로 다른 지표입니다.
+        장애 오탐은 정상 운영 중 UP에서 DOWN으로
+        전환된 경우에만 집계합니다.
+    </p>
+
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Raw Health Check Investigation
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/logs.js') }}"></script>
+{% endblock %}

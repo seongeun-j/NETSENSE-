@@ -1,0 +1,4 @@
+﻿loss_percent,alarm_mean_A,alarm_mean_B,alarm_difference_A_minus_B,alarm_supported,detection_mean_A_s,detection_mean_B_s,detection_difference_A_minus_B_s,detection_supported,detection_valid_n_A,detection_valid_n_B,trial_count_A,trial_count_B,verdict
+0,0.000000,0.000000,0.000000,False,2.502467,1.534152,0.968315,True,10,10,10,10,BASELINE
+5,0.000000,5.600000,-5.600000,True,2.298134,1.517525,0.780609,True,10,9,10,10,SUPPORTED
+10,0.100000,10.200000,-10.100000,True,2.739515,1.557251,1.182264,True,10,9,10,10,SUPPORTED

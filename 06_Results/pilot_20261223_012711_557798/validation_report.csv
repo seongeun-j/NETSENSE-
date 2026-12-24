@@ -1,0 +1,27 @@
+﻿item,result
+Total trial count,PASS
+Unique trial IDs,PASS
+Sequential trial IDs,PASS
+Valid policies,PASS
+Valid packet loss conditions,PASS
+Balanced experiment conditions,PASS
+Valid observation duration,PASS
+Raw trial IDs match summary,PASS
+Valid request results,PASS
+Valid service states,PASS
+Valid experiment phases,PASS
+Valid fault status,PASS
+Non-negative response time,PASS
+Valid request timestamps,PASS
+Trial 001: raw and summary match,PASS
+Trial 001: detection time and status,PASS
+Trial 002: raw and summary match,PASS
+Trial 002: detection time and status,PASS
+Trial 003: raw and summary match,PASS
+Trial 003: detection time and status,PASS
+Trial 004: raw and summary match,PASS
+Trial 004: detection time and status,PASS
+Trial 005: raw and summary match,PASS
+Trial 005: detection time and status,PASS
+Trial 006: raw and summary match,PASS
+Trial 006: detection time and status,PASS

@@ -1,0 +1,7 @@
+trial_id,policy,loss_percent,normal_duration_s,normal_checks,normal_failures,false_alarms,pre_fault_state,fault_status,fault_time_s,detection_time_s
+1,A,5,30,30,0,0,UP,DETECTED,30.002449,2.100606
+2,B,0,30,10,0,0,UP,DETECTED,30.004592,0.499527
+3,A,10,30,30,2,0,UP,DETECTED,30.002263,3.353505
+4,A,0,30,30,0,0,UP,DETECTED,30.002754,2.272465
+5,B,5,30,10,1,1,UP,DETECTED,30.004418,0.080045
+6,B,10,30,10,2,2,UP,DETECTED,30.001929,2.91717

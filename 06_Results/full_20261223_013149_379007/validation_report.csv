@@ -1,0 +1,135 @@
+﻿item,result
+Total trial count,PASS
+Unique trial IDs,PASS
+Sequential trial IDs,PASS
+Valid policies,PASS
+Valid packet loss conditions,PASS
+Balanced experiment conditions,PASS
+Valid observation duration,PASS
+Raw trial IDs match summary,PASS
+Valid request results,PASS
+Valid service states,PASS
+Valid experiment phases,PASS
+Valid fault status,PASS
+Non-negative response time,PASS
+Valid request timestamps,PASS
+Trial 001: raw and summary match,PASS
+Trial 001: detection time and status,PASS
+Trial 002: raw and summary match,PASS
+Trial 002: detection time and status,PASS
+Trial 003: raw and summary match,PASS
+Trial 003: detection time and status,PASS
+Trial 004: raw and summary match,PASS
+Trial 004: detection time and status,PASS
+Trial 005: raw and summary match,PASS
+Trial 005: detection time and status,PASS
+Trial 006: raw and summary match,PASS
+Trial 006: detection time and status,PASS
+Trial 007: raw and summary match,PASS
+Trial 007: detection time and status,PASS
+Trial 008: raw and summary match,PASS
+Trial 008: detection time and status,PASS
+Trial 009: raw and summary match,PASS
+Trial 009: detection time and status,PASS
+Trial 010: raw and summary match,PASS
+Trial 010: detection time and status,PASS
+Trial 011: raw and summary match,PASS
+Trial 011: detection time and status,PASS
+Trial 012: raw and summary match,PASS
+Trial 012: detection time and status,PASS
+Trial 013: raw and summary match,PASS
+Trial 013: detection time and status,PASS
+Trial 014: raw and summary match,PASS
+Trial 014: detection time and status,PASS
+Trial 015: raw and summary match,PASS
+Trial 015: detection time and status,PASS
+Trial 016: raw and summary match,PASS
+Trial 016: detection time and status,PASS
+Trial 017: raw and summary match,PASS
+Trial 017: detection time and status,PASS
+Trial 018: raw and summary match,PASS
+Trial 018: detection time and status,PASS
+Trial 019: raw and summary match,PASS
+Trial 019: detection time and status,PASS
+Trial 020: raw and summary match,PASS
+Trial 020: detection time and status,PASS
+Trial 021: raw and summary match,PASS
+Trial 021: detection time and status,PASS
+Trial 022: raw and summary match,PASS
+Trial 022: detection time and status,PASS
+Trial 023: raw and summary match,PASS
+Trial 023: detection time and status,PASS
+Trial 024: raw and summary match,PASS
+Trial 024: detection time and status,PASS
+Trial 025: raw and summary match,PASS
+Trial 025: detection time and status,PASS
+Trial 026: raw and summary match,PASS
+Trial 026: detection time and status,PASS
+Trial 027: raw and summary match,PASS
+Trial 027: detection time and status,PASS
+Trial 028: raw and summary match,PASS
+Trial 028: detection time and status,PASS
+Trial 029: raw and summary match,PASS
+Trial 029: detection time and status,PASS
+Trial 030: raw and summary match,PASS
+Trial 030: detection time and status,PASS
+Trial 031: raw and summary match,PASS
+Trial 031: detection time and status,PASS
+Trial 032: raw and summary match,PASS
+Trial 032: detection time and status,PASS
+Trial 033: raw and summary match,PASS
+Trial 033: detection time and status,PASS
+Trial 034: raw and summary match,PASS
+Trial 034: detection time and status,PASS
+Trial 035: raw and summary match,PASS
+Trial 035: detection time and status,PASS
+Trial 036: raw and summary match,PASS
+Trial 036: detection time and status,PASS
+Trial 037: raw and summary match,PASS
+Trial 037: detection time and status,PASS
+Trial 038: raw and summary match,PASS
+Trial 038: detection time and status,PASS
+Trial 039: raw and summary match,PASS
+Trial 039: detection time and status,PASS
+Trial 040: raw and summary match,PASS
+Trial 040: detection time and status,PASS
+Trial 041: raw and summary match,PASS
+Trial 041: detection time and status,PASS
+Trial 042: raw and summary match,PASS
+Trial 042: detection time and status,PASS
+Trial 043: raw and summary match,PASS
+Trial 043: detection time and status,PASS
+Trial 044: raw and summary match,PASS
+Trial 044: detection time and status,PASS
+Trial 045: raw and summary match,PASS
+Trial 045: detection time and status,PASS
+Trial 046: raw and summary match,PASS
+Trial 046: detection time and status,PASS
+Trial 047: raw and summary match,PASS
+Trial 047: detection time and status,PASS
+Trial 048: raw and summary match,PASS
+Trial 048: detection time and status,PASS
+Trial 049: raw and summary match,PASS
+Trial 049: detection time and status,PASS
+Trial 050: raw and summary match,PASS
+Trial 050: detection time and status,PASS
+Trial 051: raw and summary match,PASS
+Trial 051: detection time and status,PASS
+Trial 052: raw and summary match,PASS
+Trial 052: detection time and status,PASS
+Trial 053: raw and summary match,PASS
+Trial 053: detection time and status,PASS
+Trial 054: raw and summary match,PASS
+Trial 054: detection time and status,PASS
+Trial 055: raw and summary match,PASS
+Trial 055: detection time and status,PASS
+Trial 056: raw and summary match,PASS
+Trial 056: detection time and status,PASS
+Trial 057: raw and summary match,PASS
+Trial 057: detection time and status,PASS
+Trial 058: raw and summary match,PASS
+Trial 058: detection time and status,PASS
+Trial 059: raw and summary match,PASS
+Trial 059: detection time and status,PASS
+Trial 060: raw and summary match,PASS
+Trial 060: detection time and status,PASS

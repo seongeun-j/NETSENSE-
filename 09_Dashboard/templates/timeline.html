@@ -1,0 +1,185 @@
+
+{% extends "base.html" %}
+
+{% block breadcrumb %}Event Timeline{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">FAILURE EVENT INVESTIGATION</div>
+        <h1>Event Timeline</h1>
+        <p class="subtitle">
+            헬스체크 상태 변화 및 장애 발생 시점 추적
+        </p>
+    </div>
+
+    <a id="back-link" class="table-action" href="/trials">
+        Back to Trial Explorer
+    </a>
+</div>
+
+<div class="dataset-banner">
+    <span id="mode-label">Loading...</span>
+    <span id="dataset-name"></span>
+</div>
+
+<div id="error-message" hidden></div>
+
+<article class="panel analysis-section">
+
+    <div class="panel-heading">
+        <h2>Select Experiment</h2>
+        <p>분석할 데이터 세트와 개별 실험을 선택합니다.</p>
+    </div>
+
+    <div class="filter-grid">
+        <div class="filter-field">
+            <label for="dataset">Experiment Dataset</label>
+            <select id="dataset"></select>
+        </div>
+
+        <div class="filter-field">
+            <label for="trial-select">Trial ID</label>
+            <select id="trial-select"></select>
+        </div>
+    </div>
+
+    <div id="trial-description" class="analysis-note"></div>
+
+</article>
+
+<div class="kpi-grid">
+
+    <article class="panel kpi">
+        <span class="kpi-label">NORMAL CHECKS</span>
+        <strong id="normal-checks">—</strong>
+        <span class="kpi-desc">정상 운영 중 검사 횟수</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">FALSE ALARMS</span>
+        <strong id="false-alarms">—</strong>
+        <span class="kpi-desc">정상 운영 중 UP → DOWN</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">FAULT TIME</span>
+        <strong id="fault-time">—</strong>
+        <span class="kpi-desc">서버 중단 확인 시점</span>
+    </article>
+
+    <article class="panel kpi">
+        <span class="kpi-label">DETECTION TIME</span>
+        <strong id="detection-time">—</strong>
+        <span id="fault-status" class="kpi-desc">—</span>
+    </article>
+
+</div>
+
+<article class="panel analysis-section">
+    <div class="panel-heading">
+        <h2>Health Check State Timeline</h2>
+        <p>실제 헬스체크 종료 시점에 기록된 UP / DOWN 상태</p>
+    </div>
+
+    <div class="timeline-legend">
+        <span class="legend-item">
+            <i style="background:#75a9ee"></i>Monitor State
+        </span>
+        <span class="legend-item">
+            <i style="background:#c68b51"></i>False Alarm
+        </span>
+        <span class="legend-item">
+            <i style="background:#58b49c"></i>Recovery
+        </span>
+        <span class="legend-item">
+            <i style="background:#b94b50"></i>Server Stop
+        </span>
+    </div>
+
+    <div class="timeline-chart-area">
+        <canvas id="state-chart"></canvas>
+    </div>
+
+    <p class="analysis-note">
+        X축은 실험 시작 이후 경과 시간입니다.
+        상태 변화는 헬스체크 결과가 확정된 시점을 기준으로 표시합니다.
+    </p>
+</article>
+
+<div class="chart-grid">
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Consecutive Failures</h2>
+            <p>연속 검사 실패 횟수 및 장애 판정 기준</p>
+        </div>
+
+        <div class="chart-area">
+            <canvas id="failure-chart"></canvas>
+        </div>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <h2>Health Check Duration</h2>
+            <p>성공 및 실패한 HTTP 검사 소요 시간</p>
+        </div>
+
+        <div class="chart-area">
+            <canvas id="response-chart"></canvas>
+        </div>
+    </article>
+
+</div>
+
+<article class="panel analysis-section">
+
+    <div class="panel-heading">
+        <h2>Event History</h2>
+        <p>원본 로그에서 추출한 주요 상태 변화 및 서버 중단 이벤트</p>
+    </div>
+
+    <div id="event-history" class="event-history"></div>
+
+</article>
+
+<article class="panel">
+
+    <div class="panel-heading">
+        <h2>Health Check Records</h2>
+        <p>선택한 실험의 실제 검사 기록</p>
+    </div>
+
+    <div class="table-wrap log-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>Elapsed</th>
+                    <th>Phase</th>
+                    <th>Result</th>
+                    <th>Duration</th>
+                    <th>Reason</th>
+                    <th>Failures</th>
+                    <th>Previous</th>
+                    <th>State</th>
+                </tr>
+            </thead>
+
+            <tbody id="check-table"></tbody>
+        </table>
+    </div>
+
+</article>
+
+<footer class="content-footer">
+    NETSENSE · Failure Event Investigation
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/timeline.js') }}"></script>
+{% endblock %}
